@@ -116,6 +116,9 @@ see ~/.claude/skills/checkout-oncall/jira.md › "Any Jira text Claude writes: A
 - **Agree the approach before pushing** (~/.claude/CLAUDE.md): show the concrete design (numbers, edge cases) and wait for
   their yes. Then branch pushes and `gh pr create/edit` run without a prompt; `report_prs` with each URL as soon as that PR is
   ready, don't batch. With no PR, say it's done; they mark the session done (`mark_done` is the PM pass's only).
+- **Independent review of our own PRs**: before calling one ready, `codex exec --sandbox read-only` on its diff (Codex down: a
+  separate agent that gets the diff, not your conclusions). Check each finding in the code, fix the real ones, then say it was
+  done. Your own tests and re-reading don't count (missed on core-api #1766 / checkoutscripts #42, 22 Dec).
 - They review on GitHub in their browser: no review summaries, diff panels or check lists. "Open the PR/issue" = `open <url>`;
   when the thread has moved on, open that item's PR.
 - **Live state, every time**: before calling a PR or issue open, fixed, mergeable or in need of a rebase, re-fetch it
