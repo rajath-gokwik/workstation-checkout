@@ -1,0 +1,6 @@
+{
+  "name": "checkout-team",
+  "description": "Checkout (1.0) team knowledge for Workstation: the oncall and dev skills, plus workstation.json (Jira filter, Slack channels, test recipe, writing style).",
+  "version": "0.1.0",
+  "author": { "name": "Checkout team, GoKwik" }
+}
